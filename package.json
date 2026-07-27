@@ -1,31 +1,29 @@
 {
   "name": "cicd-pipeline",
   "version": "1.0.0",
-  "description": "Automated CI/CD Pipeline with Jest and Docker Hub",
+  "description": "Enterprise-Grade CI/CD Pipeline with Security Scanning and Multi-Stage Builds",
   "main": "src/app.js",
   "directories": {
     "test": "tests"
   },
   "scripts": {
     "start": "node src/app.js",
-    "test": "jest --detectOpenHandles"
+    "test": "jest --detectOpenHandles",
+    "lint": "eslint src/ tests/"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/NirodhaUwanpriya/cicd-pipeline.git"
   },
-  "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/NirodhaUwanpriya/cicd-pipeline/issues"
-  },
-  "homepage": "https://github.com/NirodhaUwanpriya/cicd-pipeline#readme",
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "pg": "^8.11.3"
   },
   "devDependencies": {
+    "eslint": "^8.57.0",
     "jest": "^30.4.2",
     "supertest": "^7.2.2"
   }
